@@ -118,7 +118,8 @@ Voir `RAPPORT.md` pour l'analyse complète (Questions 8-10) :
 
 ## 📧 Contact
 
-Pour questions : votre.email@example.com
+Pour questions : ahbichepro123@gmailgit push
+.com
 
 ---
 

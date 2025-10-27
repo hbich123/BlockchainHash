@@ -18,30 +18,6 @@ Ces caractéristiques les rendent adaptés pour construire des fonctions de hach
 
 ## 🏗️ Architecture
 
-```
-blockchain-ac/
-├── CMakeLists.txt
-├── README.md
-├── include/
-│   ├── crypto/
-│   │   ├── cellular_automaton.hpp
-│   │   └── ac_hash.hpp
-│   └── core/
-│       ├── transaction.hpp
-│       ├── block.hpp
-│       └── blockchain.hpp
-├── src/
-│   ├── crypto/
-│   │   ├── cellular_automaton.cpp
-│   │   └── ac_hash.cpp
-│   ├── core/
-│   │   ├── transaction.cpp
-│   │   ├── block.cpp
-│   │   └── blockchain.cpp
-│   └── main.cpp
-└── tests/
-    └── test_ac_hash.cpp
-```
 
 ## 🛠️ Compilation
 
